@@ -61,7 +61,7 @@ jobs:
 
       # Default cache path on ubuntu-latest ($HOME=/home/runner); speeds repeat runs.
       - name: Cache Grype vulnerability DB
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: /home/runner/.cache/grype
           key: grype-db-${{ env.GRYPE_VER }}-${{ runner.os }}
