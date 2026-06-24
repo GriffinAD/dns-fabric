@@ -24,7 +24,7 @@ jobs:
       SYFT_VER: "1.42.4"
       GRYPE_VER: "0.111.0"
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 
